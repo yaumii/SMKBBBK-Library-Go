@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "992739112811",
+    "project_id": "librarygo-22dac",
+    "storage_bucket": "librarygo-22dac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992739112811:android:c633e9b55c49838d857e2e",
+        "android_client_info": {
+          "package_name": "com.example.librarygo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2F6RfLcZy3PZQkg761KFWHJHgJCCvHnE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
